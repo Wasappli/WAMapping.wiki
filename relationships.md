@@ -1,6 +1,6 @@
 WAMapping supports two kinds of relationships.
 
-## classics:
+## Classics:
 
 ```
 {
@@ -82,4 +82,4 @@ An other example would be to replace the values. For example, assignees to a tas
 assigneesRelationship.relationshipPolicy = WARelationshipPolicyReplace;
 ```
 
-But if you want to set new values without deleting objects from store, then you are good to go by keeping `WARelationshipPolicyAssign`
+But if you want to set new values without deleting objects from store, then you are good to go by keeping `WARelationshipPolicyAssign`.
