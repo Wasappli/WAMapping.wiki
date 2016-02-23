@@ -1,0 +1,16 @@
+# Welcome to the WAMapping wiki!
+
+WAMapping is a library for iOS to turns dictionaries into objects and objects to dictionary.
+It's aim is to simplify the boilerplate of manually parsing the data and assigning values to an object. It's even more difficult when it comes to using it with CoreData because of the insert or update. And I do not mention performances involved.
+WAMapping solves this for you!
+
+You'll find some advanced concepts in this wiki.
+
+## Becoming a jedi
+
+- [Mastering relationships](https://github.com/Wasappli/WAMapping/wiki/relationships)
+- [Creating your own store](https://github.com/Wasappli/WAMapping/wiki/create_store)
+
+## Version history
+
+- [WAMapping 0.0.1](https://github.com/Wasappli/WAMapping/releases/tag/0.0.1) - Released Feb 23, 2015
