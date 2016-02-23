@@ -10,6 +10,7 @@ You'll find some advanced concepts in this wiki.
 
 - [Mastering relationships](https://github.com/Wasappli/WAMapping/wiki/relationships)
 - [Mastering stores](https://github.com/Wasappli/WAMapping/wiki/stores)
+- [What about threading?](https://github.com/Wasappli/WAMapping/wiki/threading)
 
 ## Version history
 
