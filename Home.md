@@ -9,7 +9,7 @@ You'll find some advanced concepts in this wiki.
 ## Becoming a jedi
 
 - [Mastering relationships](https://github.com/Wasappli/WAMapping/wiki/relationships)
-- [Creating your own store](https://github.com/Wasappli/WAMapping/wiki/create_store)
+- [Mastering stores](https://github.com/Wasappli/WAMapping/wiki/stores)
 
 ## Version history
 
