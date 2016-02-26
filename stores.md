@@ -1,5 +1,5 @@
 WAMapping is designed for flexibility with stores. The goal is to avoid you having to use CoreData along this library.
-If you want to implement a store for SQlite or NSCoding, then go for it. Feel free to open any PR with your implementation, I'd be happy to add them to the library.
+If you want to implement a store for SQlite for example, then go for it. Feel free to open any PR with your implementation, I'd be happy to add them to the library.
 
 ## Built-in stores
 WAMapping comes with two stores implementation
@@ -10,6 +10,9 @@ A simple store which stores the data inside an `NSMutableSet`. No savings on fil
 - WACoreDataStore
 
 A store to keep persistency on a CoreData stack. The input is an instance of a `NSManagedObjectContext`.
+- WANSCodingStore
+
+A store to keep persistency using NSCoding. The input is an archive path, usually on your library folder.
 
 ## Creating your own store
 
@@ -24,6 +27,6 @@ A store to keep persistency on a CoreData stack. The input is an instance of a `
 
 You noticed that the mapper needs initialization from a store.
 
-This means that you can easily map some objects from a server into CoreData and some others only in memory. For example, you could fetch a temporary dataset to present to the user. This set would not require any persistency. 
+This means that you can easily map some objects from a server into CoreData and some others only in memory. 
 
-By creating a second mapper with a memory store, this is as easy as it seems.
+For example: you could fetch a temporary dataset to present to the user. This set would not require any persistency, so create a second mapper with a memory store.
