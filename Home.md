@@ -16,3 +16,4 @@ You'll find some advanced concepts in this wiki.
 
 - [WAMapping 0.0.1](https://github.com/Wasappli/WAMapping/releases/tag/0.0.1) - Released Feb 23, 2015
 - [WAMapping 0.0.2](https://github.com/Wasappli/WAMapping/releases/tag/0.0.2) - Released Feb 26, 2015
+- [WAMapping 0.0.3](https://github.com/Wasappli/WAMapping/releases/tag/0.0.3) - Released Feb 29, 2015
