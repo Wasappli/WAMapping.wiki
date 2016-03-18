@@ -14,6 +14,8 @@ You'll find some advanced concepts in this wiki.
 
 ## Version history
 
-- [WAMapping 0.0.1](https://github.com/Wasappli/WAMapping/releases/tag/0.0.1) - Released Feb 23, 2015
-- [WAMapping 0.0.2](https://github.com/Wasappli/WAMapping/releases/tag/0.0.2) - Released Feb 26, 2015
-- [WAMapping 0.0.3](https://github.com/Wasappli/WAMapping/releases/tag/0.0.3) - Released Feb 29, 2015
+- [WAMapping 0.0.1](https://github.com/Wasappli/WAMapping/releases/tag/0.0.1) - Released Feb 23, 2016
+- [WAMapping 0.0.2](https://github.com/Wasappli/WAMapping/releases/tag/0.0.2) - Released Feb 26, 2016
+- [WAMapping 0.0.3](https://github.com/Wasappli/WAMapping/releases/tag/0.0.3) - Released Feb 29, 2016
+- [WAMapping 0.0.3](https://github.com/Wasappli/WAMapping/releases/tag/0.0.4) - Released Mar 17, 2016
+- [WAMapping 0.0.3](https://github.com/Wasappli/WAMapping/releases/tag/0.0.5) - Released Mar 18, 2016
